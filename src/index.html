@@ -1,152 +1,544 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kodji Geremie | Agent de crédit en microfinance, passionné d'IA</title>
-<meta name="description" content="Portfolio de Kodji Geremie, agent de crédit en microfinance au Cameroun (MUFID de Ngong), titulaire d'un Master en Contrôle-Audit, Comptabilité et Finance, très passionné par l'intelligence artificielle appliquée au crédit.">
+<title>Kodji Geremie | Analyste crédit · Risque et conformité</title>
+<meta name="description" content="Kodji Geremie, analyste crédit (risque et conformité) : analyse de dossiers de crédit, risque de défaut, conformité des pièces et des garanties, suivi de portefeuille et recouvrement. Master en Contrôle-Audit, Comptabilité et Finance. Concepteur de l'application MyBoutiQ.">
 <meta name="author" content="Kodji Geremie">
 <meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="fr" href="https://kodji-geremie.vercel.app/?lang=fr">
+<link rel="alternate" hreflang="en" href="https://kodji-geremie.vercel.app/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://kodji-geremie.vercel.app/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Kodji Geremie | Agent de crédit, passionné d'IA">
-<meta property="og:description" content="Agent de crédit en microfinance, Master en finance, très passionné par l'intelligence artificielle.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kodji Geremie","jobTitle":"Agent de crédit","worksFor":{"@type":"Organization","name":"MUFID de Ngong"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université de Garoua"},{"@type":"CollegeOrUniversity","name":"Université de Maroua"}],"address":{"@type":"PostalAddress","addressLocality":"Ngong","addressCountry":"CM"},"email":"geremiekodji9@gmail.com","knowsAbout":["Analyse du risque de crédit","Microfinance","Finance d'entreprise","Intelligence artificielle"]}</script>
+<meta property="og:url" content="https://kodji-geremie.vercel.app/">
+<meta property="og:title" content="Kodji Geremie | Analyste crédit · Risque et conformité">
+<meta property="og:description" content="Analyse de crédit, risque de défaut, conformité et recouvrement. Master en Contrôle-Audit, Comptabilité et Finance. Concepteur de l'application MyBoutiQ.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="profile:first_name" content="Geremie">
+<meta property="profile:last_name" content="Kodji">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://kodji-geremie.vercel.app/#person","name":"Kodji Geremie","url":"https://kodji-geremie.vercel.app/","jobTitle":"Analyste crédit · Risque et conformité","description":"Agent de crédit en microfinance, Master en Contrôle-Audit, Comptabilité et Finance (finance d'entreprise), concepteur de l'application MyBoutiQ.","worksFor":{"@type":"Organization","name":"MUFID de Ngong"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université de Garoua"},{"@type":"CollegeOrUniversity","name":"Université de Maroua"}],"address":{"@type":"PostalAddress","addressLocality":"Ngong","addressRegion":"Nord","addressCountry":"CM"},"email":"mailto:geremiekodji9@gmail.com","telephone":"+237689335389","knowsAbout":["Analyse de crédit","Risque de crédit","Risque de défaut","Conformité","Connaissance du client (KYC)","Due diligence","Suivi de portefeuille","Recouvrement","Finance d'entreprise","Audit et contrôle de gestion","Intelligence artificielle"],"knowsLanguage":[{"@type":"Language","name":"Français","alternateName":"fr"},{"@type":"Language","name":"Fulfulde","alternateName":"ff"},{"@type":"Language","name":"Anglais","alternateName":"en"}],"sameAs":["https://myboutiq.online"]},{"@type":"SoftwareApplication","name":"MyBoutiQ","url":"https://myboutiq.online","applicationCategory":"BusinessApplication","description":"Caisse, stock, crédit clients et rapports du soir pour les petits commerçants ; fonctionne sans réseau.","datePublished":"2026-06","author":{"@id":"https://kodji-geremie.vercel.app/#person"}}]}</script>
+<script>
+(function(){
+  var d=document.documentElement,KEY="kg-lang";
+  var titles={fr:"Kodji Geremie | Analyste crédit · Risque et conformité",en:"Kodji Geremie | Credit Analyst · Risk and Compliance"};
+  function ok(v){return v==="fr"||v==="en"}
+  function pick(){
+    var p=null;try{p=new URLSearchParams(location.search).get("lang")}catch(e){}
+    if(ok(p))return p;
+    try{var s=localStorage.getItem(KEY);if(ok(s))return s}catch(e){}
+    var l=(navigator.languages&&navigator.languages[0])||navigator.language||"fr";
+    return /^fr\b/i.test(l)?"fr":"en";
+  }
+  function apply(lang,save){
+    d.lang=lang;d.setAttribute("data-lang",lang);document.title=titles[lang];
+    var b=document.querySelectorAll("[data-set-lang]");
+    for(var i=0;i<b.length;i++)b[i].setAttribute("aria-pressed",String(b[i].getAttribute("data-set-lang")===lang));
+    if(save){
+      try{localStorage.setItem(KEY,lang)}catch(e){}
+      try{var u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u)}catch(e){}
+    }
+  }
+  apply(pick(),false);
+  document.addEventListener("DOMContentLoaded",function(){
+    apply(d.getAttribute("data-lang"),false);
+    document.addEventListener("click",function(e){
+      var t=e.target.closest&&e.target.closest("[data-set-lang],[data-print]");
+      if(!t)return;
+      if(t.hasAttribute("data-print")){window.print();return}
+      apply(t.getAttribute("data-set-lang"),true);
+    });
+  });
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
-:root{--bg:#f3f5f4;--surface:#ffffff;--ink:#14211f;--muted:#5a6a67;--line:#d5dddb;--accent:#0f6b5c;--accent-soft:#dcece8;--gold:#b7791f;--display:"Instrument Serif",Georgia,"Times New Roman",serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;color-scheme:light}
-@media (prefers-color-scheme: dark){:root{--bg:#0e1514;--surface:#162120;--ink:#e6eeec;--muted:#93a5a1;--line:#2a3836;--accent:#5cc2ad;--accent-soft:#1c3631;--gold:#e0a84a;color-scheme:dark}}
+:root{
+  --bg:#ffffff;--ink:#1b1f24;--muted:#5b636e;--rule:#e3e6ea;--accent:#1d4f91;
+  --font:"Source Sans 3","Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#14171b;--ink:#e7e9ec;--muted:#a0a8b3;--rule:#2b3038;--accent:#8db4ea;color-scheme:dark}
+}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
-img{max-width:100%}
-.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:48px 72px;display:flex;flex-direction:column;gap:64px}
-a{color:var(--accent)}
-h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.05}
-h3{font-size:1.05rem;font-weight:600;margin:0}
-p{margin:0}
-.label{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-.mono-badge{width:108px;height:108px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-family:var(--display);font-size:2.8rem}
-.hero h1{font-size:clamp(2.6rem,7vw,4.4rem)}
-.hero h1 em{color:var(--accent)}
-.role{font-size:1.1rem;color:var(--muted);margin-top:8px;max-width:60ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.tag{font-family:var(--mono);font-size:.78rem;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
-.tag.on{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
-@media (max-width:560px){.hero{grid-template-columns:1fr}.mono-badge{width:84px;height:84px;font-size:2.2rem}}
-.intro{font-family:var(--display);font-size:clamp(1.4rem,3.4vw,1.9rem);line-height:1.3;max-width:34ch}
-.intro b{font-weight:400;color:var(--accent)}
-section{display:flex;flex-direction:column;gap:24px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;flex-wrap:wrap}
-.sec-head h2{font-size:2rem}
-.ledger{display:flex;flex-direction:column}
-.row{display:grid;grid-template-columns:170px 1fr;gap:24px;padding-block:20px;border-bottom:1px dashed var(--line)}
-.row:last-child{border-bottom:0}
-.row .when{font-family:var(--mono);font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
-.row .what{min-width:0;display:flex;flex-direction:column;gap:6px}
-.org{color:var(--muted)}
-.row ul{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
-.status{display:inline-block;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--accent);color:var(--bg);margin-left:8px;vertical-align:2px}
-@media (max-width:600px){.row{grid-template-columns:1fr;gap:6px}}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.skill-group{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:12px}
-.skill-group ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.skill-group li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
-.skill-group li:last-child{border-bottom:0;padding-bottom:0}
-.lvl{font-family:var(--mono);font-size:.78rem;color:var(--muted);white-space:nowrap}
-.ai{background:var(--ink);color:var(--bg);border-radius:12px;padding:clamp(24px,5vw,44px);display:flex;flex-direction:column;gap:24px}
-.ai .label{color:var(--gold)}
-.ai h2{font-size:clamp(2rem,5vw,2.8rem)}
-.ai h2 em{color:var(--gold)}
-.ai p.lead{max-width:62ch;opacity:.88}
-.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.use{border:1px solid color-mix(in srgb,var(--bg) 22%,transparent);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.use .k{font-family:var(--mono);font-size:.72rem;color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
-.use p{font-size:.95rem;opacity:.85}
-.path{display:flex;flex-direction:column;gap:10px}
-.step{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:baseline;padding-block:10px;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent)}
-.step .t{font-family:var(--mono);font-size:.8rem;opacity:.7}
-.step .s{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);white-space:nowrap}
-@media (max-width:560px){.step{grid-template-columns:1fr;gap:2px}}
-.thesis{border-left:3px solid var(--gold);padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:64ch}
-.thesis q{font-family:var(--display);font-size:1.5rem;line-height:1.3;quotes:none}
-.langs{display:flex;flex-wrap:wrap;gap:12px}
-.lang{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 18px;display:flex;flex-direction:column;gap:2px;min-width:150px}
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.c{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.c .v{font-family:var(--mono);font-size:.95rem;word-break:break-all;color:var(--ink);text-decoration:none}
-footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;font-variant-numeric:lining-nums}
+a{color:var(--accent);text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3,p,ul{margin:0}
+ul{padding-left:1.15em}
+li+li{margin-top:.3em}
+button{font:inherit;color:inherit}
+
+.page{max-width:780px;margin:0 auto;padding:28px 20px 64px}
+.toolbar{display:flex;justify-content:flex-end;align-items:center;gap:20px;font-size:.95rem}
+.toolbar button{background:none;border:0;padding:4px 2px;cursor:pointer;color:var(--muted)}
+.toolbar button:hover{color:var(--ink)}
+.toolbar button[aria-pressed="true"]{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.toolbar .switch{display:flex;align-items:center;gap:6px;color:var(--muted)}
+.toolbar :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+[data-lang-block="en"]{display:none}
+html[data-lang="en"] [data-lang-block="en"]{display:block}
+html[data-lang="en"] [data-lang-block="fr"]{display:none}
+html[data-lang="en"] span[data-lang-block="en"]{display:inline}
+
+header{padding:28px 0 32px;border-bottom:1px solid var(--rule)}
+h1{font-size:clamp(2rem,6vw,2.6rem);line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.headline{font-size:clamp(1.15rem,3.2vw,1.35rem);font-weight:600;color:var(--accent);margin-top:6px;line-height:1.35}
+.meta{margin-top:14px;color:var(--muted);display:flex;flex-wrap:wrap;column-gap:22px;row-gap:4px}
+.meta a{color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.meta a:hover{text-decoration:underline}
+
+main section{margin-top:44px}
+h2{font-size:1.3rem;font-weight:700;line-height:1.3;margin-bottom:16px}
+h3{font-size:1.05rem;font-weight:700;line-height:1.35}
+.summary{font-size:1.1rem;line-height:1.6;max-width:64ch}
+.strengths{list-style:none;padding:0;margin-top:20px}
+.strengths li+li{margin-top:8px}
+.strengths b{font-weight:600}
+
+.entry{display:grid;grid-template-columns:150px 1fr;column-gap:28px}
+.entry+.entry{margin-top:26px}
+.when{color:var(--muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.org{color:var(--muted);margin-top:2px}
+.entry ul{margin-top:8px}
+.entry p+p{margin-top:8px}
+.note{margin-top:8px}
+
+.project{max-width:68ch}
+.project h3{font-size:1.15rem}
+.project h3 a{font-weight:400;font-size:1rem;margin-left:10px;white-space:nowrap}
+.project p{margin-top:10px}
+.project ul{margin-top:12px}
+
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.skills h3{font-size:1rem;margin-bottom:6px}
+.skills ul{list-style:none;padding:0}
+.skills li+li{margin-top:4px}
+.lvl{color:var(--muted)}
+
+.ai p{max-width:66ch}
+.ai h3{margin-top:22px;margin-bottom:6px;font-size:1rem}
+.ai .rule{margin-top:20px;color:var(--muted)}
+
+.langs{list-style:none;padding:0;display:flex;flex-wrap:wrap;column-gap:40px;row-gap:6px}
+.langs li{margin-top:0}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);color:var(--muted);font-size:.95rem;display:flex;flex-wrap:wrap;column-gap:22px;row-gap:4px}
+footer a{color:inherit;overflow-wrap:anywhere}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:16px 16px 48px}
+  header{padding:20px 0 26px}
+  main section{margin-top:36px}
+  .entry{grid-template-columns:1fr}
+  .when{margin-bottom:2px}
+  .skills{grid-template-columns:1fr;gap:20px}
+  .project h3 a{display:block;margin-left:0;margin-top:2px}
+}
+
+@media print{
+  @page{size:A4;margin:14mm 15mm}
+  :root{--bg:#fff;--ink:#000;--muted:#444;--rule:#bbb;--accent:#1d4f91;color-scheme:light}
+  body{font-size:10pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{max-width:none;padding:0}
+  .toolbar{display:none}
+  header{padding:0 0 12pt}
+  h1{font-size:20pt}
+  .headline{font-size:13pt}
+  main section{margin-top:13pt}
+  h2{font-size:13pt;margin-bottom:6pt;break-after:avoid}
+  h3{font-size:11pt;break-after:avoid}
+  .summary{font-size:10.5pt}
+  .summary,.project,.ai p{max-width:none}
+  header{padding-bottom:10pt}
+  .entry{grid-template-columns:30mm 1fr;break-inside:avoid}
+  .entry+.entry{margin-top:10pt}
+  .skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:12pt}
+  .skills>div,.strengths li,.project li{break-inside:avoid}
+  .entry ul,.project ul{margin-top:4pt}
+  li+li{margin-top:1pt}
+  a{color:inherit;text-decoration:none}
+  .project h3 a{color:var(--accent)}
+  footer{display:none}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="hero">
-<div class="mono-badge" aria-hidden="true">KG</div>
-<div>
-<span class="label">Portfolio · Ngong, Cameroun</span>
-<h1>Kodji <em>Geremie</em></h1>
-<p class="role">Agent de crédit en microfinance · Master en Contrôle-Audit, Comptabilité et Finance</p>
-<div class="tags"><span class="tag on">Analyse du risque de crédit</span><span class="tag">Microfinance</span><span class="tag">Finance d'entreprise</span><span class="tag on">Passionné d'IA</span></div>
-</div>
+<div class="page">
+
+<nav class="toolbar" aria-label="Langue / Language">
+  <div class="switch">
+    <button type="button" data-set-lang="fr" lang="fr" aria-pressed="true" title="Français">FR</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-set-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+  </div>
+  <button type="button" data-print><span data-lang-block="fr">Imprimer</span><span data-lang-block="en" lang="en">Print</span></button>
+</nav>
+
+<!-- ================= FRANÇAIS ================= -->
+<div data-lang-block="fr" lang="fr">
+<header>
+  <h1>Kodji Geremie</h1>
+  <p class="headline">Analyste crédit · Risque et conformité</p>
+  <p class="meta">
+    <span>Ngong, Nord, Cameroun</span>
+    <span>Ouvert aux opportunités en Europe</span>
+    <a href="mailto:geremiekodji9@gmail.com">geremiekodji9@gmail.com</a>
+    <a href="tel:+237689335389">+237 689 335 389</a>
+  </p>
 </header>
-<p class="intro">J'analyse des demandes de crédit au quotidien, et je suis <b>très passionné par l'intelligence artificielle</b>. Mon ambition : l'utiliser pour prendre de meilleures décisions de crédit.</p>
-<section aria-labelledby="exp">
-<div class="sec-head"><h2 id="exp">Expérience</h2><span class="label">Terrain · crédit</span></div>
-<div class="ledger">
-<div class="row"><div class="when">En poste<br>1 an</div><div class="what"><h3>Agent de crédit <span class="status">Actuel</span></h3><p class="org">MUFID de Ngong, Mutuelle financière de développement</p><ul><li>Montage et analyse des dossiers de demande de crédit</li><li>Vérification de la conformité des pièces et des garanties</li><li>Suivi du portefeuille de crédit et des échéances de remboursement</li><li>Relance et recouvrement des créances en retard</li><li>Utilisation quotidienne du logiciel bancaire Cloud Bank</li></ul></div></div>
-<div class="row"><div class="when">07/2025 – 01/2026</div><div class="what"><h3>Stagiaire agent de crédit (perfectionnement)</h3><p class="org">MUFID de Ngong</p><ul><li>Approfondissement des pratiques de crédit en microfinance et intégration à l'institution</li></ul></div></div>
-<div class="row"><div class="when">03/2025 – 06/2025</div><div class="what"><h3>Stagiaire agent de crédit</h3><p class="org">MUFID de Ngong</p><ul><li>Collecte et contrôle de conformité des dossiers de crédit journalier</li><li>Mission de recouvrement sur le terrain</li><li>Recherche pour le mémoire sur la gestion du risque de crédit</li></ul></div></div>
-</div>
+
+<main>
+<section aria-labelledby="fr-profil">
+  <h2 id="fr-profil">Profil</h2>
+  <p class="summary">Agent de crédit en institution de microfinance, titulaire d'un Master en Contrôle-Audit, Comptabilité et Finance (option finance d'entreprise). J'analyse des dossiers de crédit, j'apprécie le risque de défaut, je contrôle la conformité des pièces et des garanties, et je suis le portefeuille jusqu'au recouvrement. Mon mémoire de master porte sur la gestion du risque de crédit. En parallèle, j'ai conçu et je pilote MyBoutiQ, une application de gestion avec suivi du crédit clients pour les petits commerçants.</p>
+  <ul class="strengths">
+    <li><b>Analyse de crédit</b> : montage et analyse des dossiers, appréciation du risque de défaut</li>
+    <li><b>Conformité</b> : contrôle des pièces et des garanties, connaissance du client (KYC), due diligence</li>
+    <li><b>Portefeuille</b> : suivi des échéances, relances et recouvrement des impayés</li>
+    <li><b>Finance</b> : Master Contrôle-Audit, Comptabilité et Finance, mémoire sur le risque de crédit</li>
+    <li><b>Outils</b> : Excel avancé, Sage Saari Comptabilité i7, logiciel bancaire Cloud Bank</li>
+  </ul>
 </section>
-<div class="thesis"><span class="label">Mémoire de master</span><q>Gestion du risque de crédit au sein de la MUFID de Ngong</q><p class="org">Étude du risque de défaut dans une mutuelle de microfinance : identification des causes d'impayés et des outils de maîtrise du risque.</p></div>
-<section aria-labelledby="edu">
-<div class="sec-head"><h2 id="edu">Formation</h2><span class="label">Bac+5</span></div>
-<div class="ledger">
-<div class="row"><div class="when">2024 – 2025</div><div class="what"><h3>Master 1 et 2 · Contrôle-Audit, Comptabilité et Finance</h3><p class="org">École Supérieure des Sciences Économiques et Commerciales, Université de Garoua · Option finance d'entreprise</p></div></div>
-<div class="row"><div class="when">2021 – 2023</div><div class="what"><h3>Licence en Économie et Gestion · Option gestion</h3><p class="org">Université de Maroua</p></div></div>
-<div class="row"><div class="when">2020</div><div class="what"><h3>Baccalauréat général</h3><p class="org">Lycée Classique et Moderne de Mokolo</p></div></div>
-</div>
+
+<section aria-labelledby="fr-exp">
+  <h2 id="fr-exp">Expérience</h2>
+  <div class="entry">
+    <p class="when">Depuis 02/2026</p>
+    <div>
+      <h3>Agent de crédit</h3>
+      <p class="org">MUFID de Ngong, Mutuelle financière de développement · Cameroun</p>
+      <ul>
+        <li>Montage et analyse des dossiers de demande de crédit, appréciation du risque de défaut</li>
+        <li>Vérification de la conformité des pièces et des garanties (connaissance du client, due diligence)</li>
+        <li>Suivi du portefeuille de crédit et des échéances de remboursement</li>
+        <li>Relance et recouvrement des créances en retard</li>
+        <li>Utilisation quotidienne du logiciel bancaire Cloud Bank</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">07/2025 – 01/2026</p>
+    <div>
+      <h3>Stagiaire agent de crédit (perfectionnement)</h3>
+      <p class="org">MUFID de Ngong</p>
+      <ul>
+        <li>Approfondissement des pratiques de crédit en microfinance et intégration à l'institution</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">03/2025 – 06/2025</p>
+    <div>
+      <h3>Stagiaire agent de crédit</h3>
+      <p class="org">MUFID de Ngong</p>
+      <ul>
+        <li>Collecte et contrôle de conformité des dossiers de crédit journalier</li>
+        <li>Mission de recouvrement sur le terrain</li>
+        <li>Recherche pour le mémoire sur la gestion du risque de crédit</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section aria-labelledby="sk">
-<div class="sec-head"><h2 id="sk">Compétences</h2><span class="label">Métier · outils · savoir-être</span></div>
-<div class="skills">
-<div class="skill-group"><span class="label">Crédit et finance</span><ul><li>Analyse de dossiers de crédit <span class="lvl">Pratique</span></li><li>Gestion du risque de crédit <span class="lvl">Avancé</span></li><li>Recouvrement <span class="lvl">Pratique</span></li><li>Audit et contrôle de gestion <span class="lvl">Master</span></li></ul></div>
-<div class="skill-group"><span class="label">Outils</span><ul><li>Microsoft Excel <span class="lvl">Avancé</span></li><li>Microsoft Word <span class="lvl">Avancé</span></li><li>Sage Saari Comptabilité i7 <span class="lvl">Avancé</span></li><li>Cloud Bank <span class="lvl">Quotidien</span></li></ul></div>
-<div class="skill-group"><span class="label">Savoir-être</span><ul><li>Gestion du stress</li><li>Médiation et relation client</li><li>Curiosité et apprentissage continu</li><li>Animation et reportage</li></ul></div>
-</div>
+
+<section aria-labelledby="fr-proj">
+  <h2 id="fr-proj">Ce que j'ai construit</h2>
+  <div class="project">
+    <h3>MyBoutiQ <a href="https://myboutiq.online" rel="noopener">myboutiq.online</a></h3>
+    <p>Application que j'ai conçue et que je pilote, lancée en juin 2026 : caisse, stock, crédit clients et rapports du soir pour les petits commerçants du Cameroun et d'Afrique francophone. Elle fonctionne sans réseau.</p>
+    <p>Le crédit clients, c'est du risque de crédit appliqué au commerce de proximité : carnet des dettes, relances et suivi des impayés.</p>
+    <ul>
+      <li>Près de 300 versions publiées depuis le lancement</li>
+      <li>Plus de 4 000 vérifications automatiques passées avant chaque mise en ligne</li>
+      <li>Vente à la voix, clôture de caisse avec calcul d'écart</li>
+      <li>Paiements Orange Money, MTN MoMo, espèces et crédit</li>
+      <li>Synchronisation entre téléphones, assistant WhatsApp en pilote</li>
+      <li>Application Android préparée</li>
+    </ul>
+  </div>
 </section>
-<section class="ai" aria-labelledby="ia">
-<span class="label">Projet professionnel</span>
-<h2 id="ia">Passionné par l'IA, <em>au service du crédit</em></h2>
-<p class="lead">Je suis très passionné par l'intelligence artificielle. Je suis son évolution de près, je l'utilise déjà pour apprendre et je me forme chaque semaine pour aller plus loin. En microfinance, chaque décision de crédit compte. Mon objectif est de combiner mon expérience terrain avec les outils de données et d'intelligence artificielle, pour analyser plus vite, mieux anticiper les impayés et servir plus de clients.</p>
-<div class="uses">
-<div class="use"><span class="k">Analyse</span><h3>Synthèse des dossiers</h3><p>Utiliser l'IA pour résumer un dossier et repérer les points de risque avant le comité de crédit.</p></div>
-<div class="use"><span class="k">Données</span><h3>Suivi du portefeuille</h3><p>Construire des tableaux de bord sur les retards de remboursement et le portefeuille à risque.</p></div>
-<div class="use"><span class="k">Modèles</span><h3>Scoring de crédit</h3><p>Comprendre comment les modèles de scoring automatisent et fiabilisent la décision de crédit.</p></div>
-</div>
-<div class="path">
-<span class="label">Parcours de formation</span>
-<div class="step"><span class="t">Étape 1</span><span>Bases de l'IA · Elements of AI, AI for Everyone</span><span class="s">En cours</span></div>
-<div class="step"><span class="t">Étape 2</span><span>Excel avancé et Power BI · certification PL-300</span><span class="s">Prévu</span></div>
-<div class="step"><span class="t">Étape 3</span><span>SQL et Python pour la finance</span><span class="s">Prévu</span></div>
-<div class="step"><span class="t">Étape 4</span><span>Microsoft Azure AI Fundamentals (AI-900)</span><span class="s">Prévu</span></div>
-</div>
-<p style="font-size:.9rem;opacity:.75">Règle que j'applique : aucune donnée personnelle de client n'est saisie dans un outil d'IA public. Les informations sont toujours anonymisées.</p>
+
+<section aria-labelledby="fr-edu">
+  <h2 id="fr-edu">Formation</h2>
+  <div class="entry">
+    <p class="when">2024 – 2025</p>
+    <div>
+      <h3>Master 1 et 2 · Contrôle-Audit, Comptabilité et Finance</h3>
+      <p class="org">École Supérieure des Sciences Économiques et Commerciales, Université de Garoua · Option finance d'entreprise</p>
+      <p class="note">Mémoire : « Gestion du risque de crédit au sein de la MUFID de Ngong ». Étude du risque de défaut dans une mutuelle de microfinance : causes des impayés et outils de maîtrise du risque.</p>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">2021 – 2023</p>
+    <div>
+      <h3>Licence en Économie et Gestion · Option gestion</h3>
+      <p class="org">Université de Maroua</p>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">2020</p>
+    <div>
+      <h3>Baccalauréat général</h3>
+      <p class="org">Lycée Classique et Moderne de Mokolo</p>
+    </div>
+  </div>
 </section>
-<section aria-labelledby="lg">
-<div class="sec-head"><h2 id="lg">Langues</h2></div>
-<div class="langs"><div class="lang"><strong>Français</strong><span class="lvl">Courant</span></div><div class="lang"><strong>Fulfulde</strong><span class="lvl">Langue maternelle</span></div><div class="lang"><strong>Anglais</strong><span class="lvl">En progression</span></div></div>
+
+<section aria-labelledby="fr-comp">
+  <h2 id="fr-comp">Compétences</h2>
+  <div class="skills">
+    <div>
+      <h3>Crédit et finance</h3>
+      <ul>
+        <li>Analyse de dossiers de crédit <span class="lvl">– pratique</span></li>
+        <li>Gestion du risque de crédit <span class="lvl">– avancé</span></li>
+        <li>Recouvrement <span class="lvl">– pratique</span></li>
+        <li>Audit et contrôle de gestion <span class="lvl">– niveau master</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outils</h3>
+      <ul>
+        <li>Microsoft Excel <span class="lvl">– avancé</span></li>
+        <li>Microsoft Word <span class="lvl">– avancé</span></li>
+        <li>Sage Saari Comptabilité i7 <span class="lvl">– avancé</span></li>
+        <li>Cloud Bank <span class="lvl">– usage quotidien</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Savoir-être</h3>
+      <ul>
+        <li>Gestion du stress</li>
+        <li>Médiation et relation client</li>
+        <li>Curiosité et apprentissage continu</li>
+        <li>Animation et reportage</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section aria-labelledby="ct">
-<div class="sec-head"><h2 id="ct">Contact</h2><span class="label">Ouvert aux opportunités · Belgique et international</span></div>
-<div class="contact">
-<div class="c"><span class="label">E-mail</span><a class="v" href="mailto:geremiekodji9@gmail.com">geremiekodji9@gmail.com</a></div>
-<div class="c"><span class="label">Téléphone</span><a class="v" href="tel:+237689335389">+237 689 335 389</a></div>
-<div class="c"><span class="label">Localisation</span><span class="v">Ngong, Nord, Cameroun</span></div>
+
+<section aria-labelledby="fr-lang">
+  <h2 id="fr-lang">Langues</h2>
+  <ul class="langs">
+    <li>Français <span class="lvl">– courant</span></li>
+    <li>Fulfulde <span class="lvl">– langue maternelle</span></li>
+    <li>Anglais <span class="lvl">– en progression</span></li>
+  </ul>
+</section>
+<section class="ai" aria-labelledby="fr-ia">
+  <h2 id="fr-ia">Intelligence artificielle et données</h2>
+  <p>Je suis de près l'évolution de l'intelligence artificielle, je l'utilise déjà pour apprendre et je me forme chaque semaine. En crédit, chaque décision compte : mon objectif est de combiner mon expérience de terrain avec les outils de données et d'IA, pour analyser plus vite, mieux anticiper les impayés et servir plus de clients.</p>
+  <h3>Ce que je veux en faire</h3>
+  <ul>
+    <li>Synthèse des dossiers : résumer un dossier et repérer les points de risque avant le comité de crédit</li>
+    <li>Suivi du portefeuille : tableaux de bord sur les retards de remboursement et le portefeuille à risque</li>
+    <li>Scoring de crédit : comprendre comment les modèles automatisent et fiabilisent la décision de crédit</li>
+  </ul>
+  <h3>Parcours de formation</h3>
+  <ul>
+    <li>En cours : bases de l'IA, avec Elements of AI et AI for Everyone</li>
+    <li>Prévu : Excel avancé et Power BI, certification PL-300</li>
+    <li>Prévu : SQL et Python pour la finance</li>
+    <li>Prévu : Microsoft Azure AI Fundamentals (AI-900)</li>
+  </ul>
+  <p class="rule">Règle que j'applique : aucune donnée personnelle de client n'est saisie dans un outil d'IA public. Les informations sont toujours anonymisées.</p>
+</section>
+
+</main>
+
+<footer>
+  <span>Kodji Geremie</span>
+  <a href="mailto:geremiekodji9@gmail.com">geremiekodji9@gmail.com</a>
+  <a href="tel:+237689335389">+237 689 335 389</a>
+</footer>
 </div>
+
+<!-- ================= ENGLISH ================= -->
+<div data-lang-block="en" lang="en">
+<header>
+  <h1>Kodji Geremie</h1>
+  <p class="headline">Credit Analyst · Risk and Compliance</p>
+  <p class="meta">
+    <span>Ngong, North Region, Cameroon</span>
+    <span>Open to opportunities in Europe</span>
+    <a href="mailto:geremiekodji9@gmail.com">geremiekodji9@gmail.com</a>
+    <a href="tel:+237689335389">+237 689 335 389</a>
+  </p>
+</header>
+
+<main>
+<section aria-labelledby="en-profile">
+  <h2 id="en-profile">Profile</h2>
+  <p class="summary">Credit officer at a microfinance institution, with a Master's degree in Control-Audit, Accounting and Finance (corporate finance track). I analyse credit applications, assess default risk, check the compliance of supporting documents and collateral, and follow the loan portfolio through to recovery. My Master's thesis focused on credit risk management. Alongside my job, I designed and run MyBoutiQ, a management app with customer credit tracking for small retailers.</p>
+  <ul class="strengths">
+    <li><b>Credit analysis</b>: preparing and analysing loan files, assessing default risk</li>
+    <li><b>Compliance</b>: checking supporting documents and collateral, know your customer (KYC), due diligence</li>
+    <li><b>Portfolio</b>: monitoring repayment schedules, follow-up and recovery of arrears</li>
+    <li><b>Finance</b>: Master's in Control-Audit, Accounting and Finance, thesis on credit risk</li>
+    <li><b>Tools</b>: advanced Excel, Sage Saari Comptabilité i7, Cloud Bank core banking software</li>
+  </ul>
 </section>
-<footer>Kodji Geremie · Portfolio professionnel · 2026</footer>
+
+<section aria-labelledby="en-exp">
+  <h2 id="en-exp">Experience</h2>
+  <div class="entry">
+    <p class="when">Since 02/2026</p>
+    <div>
+      <h3>Credit Officer</h3>
+      <p class="org">MUFID de Ngong, development finance mutual (microfinance) · Cameroon</p>
+      <ul>
+        <li>Preparing and analysing credit applications, assessing default risk</li>
+        <li>Checking the compliance of supporting documents and collateral (know your customer, due diligence)</li>
+        <li>Monitoring the loan portfolio and repayment schedules</li>
+        <li>Follow-up and recovery of overdue receivables</li>
+        <li>Daily use of the Cloud Bank core banking software</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">07/2025 – 01/2026</p>
+    <div>
+      <h3>Credit Officer Intern (advanced placement)</h3>
+      <p class="org">MUFID de Ngong</p>
+      <ul>
+        <li>Deepened microfinance lending practice and integrated into the institution</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">03/2025 – 06/2025</p>
+    <div>
+      <h3>Credit Officer Intern</h3>
+      <p class="org">MUFID de Ngong</p>
+      <ul>
+        <li>Collected daily loan files and checked their compliance</li>
+        <li>Field debt recovery assignment</li>
+        <li>Research for the Master's thesis on credit risk management</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="en-proj">
+  <h2 id="en-proj">What I built</h2>
+  <div class="project">
+    <h3>MyBoutiQ <a href="https://myboutiq.online" rel="noopener">myboutiq.online</a></h3>
+    <p>An app I designed and run, launched in June 2026: checkout, stock, customer credit and end-of-day reports for small retailers in Cameroon and French-speaking Africa. It works offline.</p>
+    <p>Customer credit is credit risk applied to neighbourhood retail: a debt ledger, payment reminders and tracking of unpaid balances.</p>
+    <ul>
+      <li>Close to 300 versions released since launch</li>
+      <li>More than 4,000 automated checks passed before every release</li>
+      <li>Voice-driven sales, cash register closing with discrepancy calculation</li>
+      <li>Payments by Orange Money, MTN MoMo, cash and credit</li>
+      <li>Sync between phones, WhatsApp assistant in pilot</li>
+      <li>Android app prepared</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="en-edu">
+  <h2 id="en-edu">Education</h2>
+  <div class="entry">
+    <p class="when">2024 – 2025</p>
+    <div>
+      <h3>Master's degree (M1 and M2) · Control-Audit, Accounting and Finance</h3>
+      <p class="org">École Supérieure des Sciences Économiques et Commerciales, Université de Garoua · Corporate finance track</p>
+      <p class="note">Thesis: “Credit risk management at MUFID de Ngong”. A study of default risk in a microfinance mutual: causes of arrears and risk control tools.</p>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">2021 – 2023</p>
+    <div>
+      <h3>Bachelor's degree (Licence) in Economics and Management · Management track</h3>
+      <p class="org">Université de Maroua</p>
+    </div>
+  </div>
+  <div class="entry">
+    <p class="when">2020</p>
+    <div>
+      <h3>Baccalauréat (secondary school diploma)</h3>
+      <p class="org">Lycée Classique et Moderne de Mokolo</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="en-skills">
+  <h2 id="en-skills">Skills</h2>
+  <div class="skills">
+    <div>
+      <h3>Credit and finance</h3>
+      <ul>
+        <li>Credit file analysis <span class="lvl">– practical</span></li>
+        <li>Credit risk management <span class="lvl">– advanced</span></li>
+        <li>Debt recovery <span class="lvl">– practical</span></li>
+        <li>Audit and management control <span class="lvl">– Master's level</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Tools</h3>
+      <ul>
+        <li>Microsoft Excel <span class="lvl">– advanced</span></li>
+        <li>Microsoft Word <span class="lvl">– advanced</span></li>
+        <li>Sage Saari Comptabilité i7 <span class="lvl">– advanced</span></li>
+        <li>Cloud Bank <span class="lvl">– daily use</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Soft skills</h3>
+      <ul>
+        <li>Working under pressure</li>
+        <li>Mediation and client relations</li>
+        <li>Curiosity and continuous learning</li>
+        <li>Event hosting and reporting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="en-lang">
+  <h2 id="en-lang">Languages</h2>
+  <ul class="langs">
+    <li>French <span class="lvl">– fluent</span></li>
+    <li>Fulfulde <span class="lvl">– native</span></li>
+    <li>English <span class="lvl">– improving</span></li>
+  </ul>
+</section>
+<section class="ai" aria-labelledby="en-ai">
+  <h2 id="en-ai">Artificial intelligence and data</h2>
+  <p>I follow the progress of artificial intelligence closely, already use it to learn, and train every week. In credit, every decision counts: my aim is to combine field experience with data and AI tools to analyse faster, anticipate arrears better and serve more clients.</p>
+  <h3>What I want to use it for</h3>
+  <ul>
+    <li>File summaries: summarising a loan file and flagging risk points before the credit committee</li>
+    <li>Portfolio monitoring: dashboards on repayment arrears and portfolio at risk</li>
+    <li>Credit scoring: understanding how models automate and strengthen credit decisions</li>
+  </ul>
+  <h3>Learning path</h3>
+  <ul>
+    <li>In progress: AI fundamentals, with Elements of AI and AI for Everyone</li>
+    <li>Planned: advanced Excel and Power BI, PL-300 certification</li>
+    <li>Planned: SQL and Python for finance</li>
+    <li>Planned: Microsoft Azure AI Fundamentals (AI-900)</li>
+  </ul>
+  <p class="rule">A rule I follow: no client personal data is ever entered into a public AI tool. Information is always anonymised.</p>
+</section>
+
+</main>
+
+<footer>
+  <span>Kodji Geremie</span>
+  <a href="mailto:geremiekodji9@gmail.com">geremiekodji9@gmail.com</a>
+  <a href="tel:+237689335389">+237 689 335 389</a>
+</footer>
+</div>
+
 </div>
 </body>
 </html>
